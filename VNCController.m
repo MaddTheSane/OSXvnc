@@ -215,7 +215,7 @@ static NSMutableArray *localIPAddresses(void) {
 - (IBAction) terminateRequest: sender {
     if (clientList.count && !shutdownSignal) {
         NSAlert *alert = [[NSAlert alloc] init];
-        alert.messageText = NSLocalizedString(@"Quit Vine Server", nil);
+        alert.messageText = NSLocalizedString(@"Quit Vine Server", @"Quit Vine Server");
         alert.informativeText = [NSString localizedStringWithFormat:NSLocalizedString(@"Disconnect %lu clients and quit Vine Server?", nil), (unsigned long)clientList.count];
         [alert addButtonWithTitle:NSLocalizedString(@"Cancel", nil)];
         [alert addButtonWithTitle:NSLocalizedString(@"Quit", nil)];
@@ -512,7 +512,7 @@ static NSMutableArray *localIPAddresses(void) {
 
     if (!passwordField.stringValue.length)
         [statusMessage appendFormat:@"%@(%@)", NSLocalizedString(@"Server Running", nil),
-         NSLocalizedString(@"No Authentication", nil)];
+         NSLocalizedString(@"No Authentication", @"no password protection")];
     else
         [statusMessage appendString: NSLocalizedString(@"Server Running", nil)];
 
@@ -877,12 +877,12 @@ static NSMutableArray *localIPAddresses(void) {
                                                    object: controller];
 
         if (!passwordField.stringValue.length)
-            [statusMessageField setStringValue:[NSString stringWithFormat:@"%@ - %@", NSLocalizedString(@"Server Running", nil), NSLocalizedString(@"No Authentication", nil)]];
+            [statusMessageField setStringValue:[NSString stringWithFormat:@"%@ - %@", NSLocalizedString(@"Server Running", nil), NSLocalizedString(@"No Authentication", @"no password protection")]];
         else
             [statusMessageField setStringValue:NSLocalizedString(@"Server Running", nil)];
         //[startServerButton setEnabled:FALSE];
-        [startServerButton setTitle:NSLocalizedString(@"Restart Server", nil)];
-        [startServerMenuItem setTitle:NSLocalizedString(@"Restart Server", nil)];
+        [startServerButton setTitle:NSLocalizedString(@"Restart Server", @"Restart Server")];
+        [startServerMenuItem setTitle:NSLocalizedString(@"Restart Server", @"Restart Server")];
         [stopServerButton setEnabled:TRUE];
         serverMenuItem.state = NSControlStateValueOn;
         // We really don't want people to accidentally stop the server
@@ -1584,9 +1584,9 @@ static NSMutableArray *localIPAddresses(void) {
     if (!passwordField.stringValue.length) {
         NSAlert *alert = [[NSAlert alloc] init];
         alert.messageText = NSLocalizedString(@"System Server", nil);
-        alert.informativeText = NSLocalizedString(@"No password has been specified for the System Server.  The System Server will automatically launch every time your machine is restarted.  Are you sure that you want to install a System Server with no password", nil);
+        alert.informativeText = NSLocalizedString(@"No password has been specified for the System Server.  The System Server will automatically launch every time your machine is restarted.  Are you sure that you want to install a System Server with no password", @"Having a password is a good idea!");
         [alert addButtonWithTitle:NSLocalizedString(@"Cancel", nil)];
-        [alert addButtonWithTitle:NSLocalizedString(@"Start Server", nil)];
+        [alert addButtonWithTitle:NSLocalizedString(@"Start Server", @"Start Server")];
         [alert beginSheetModalForWindow:systemServerWindow completionHandler:^(NSModalResponse returnCode) {
             if (returnCode == NSAlertFirstButtonReturn) {
                 return;

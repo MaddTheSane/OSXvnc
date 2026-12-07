@@ -11,7 +11,6 @@
 
     },
     "Connection invitation sent to Connect Host" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -65,7 +64,6 @@
 
     },
     "Error: No Authorization" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -97,7 +95,6 @@
 
     },
     "Error: Unable To Setup Password File" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -161,7 +158,6 @@
       }
     },
     "Error: Unabled to remove startup item" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -199,7 +195,6 @@
 
     },
     "Host Name" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -228,7 +223,6 @@
       }
     },
     "Host Names" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -260,7 +254,6 @@
 
     },
     "IP Address" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -289,7 +282,6 @@
       }
     },
     "IP Addresses" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -347,7 +339,7 @@
       }
     },
     "No Authentication" : {
-      "extractionState" : "manual",
+      "comment" : "no password protection",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -361,7 +353,7 @@
 
     },
     "No password has been specified for the System Server.  The System Server will automatically launch every time your machine is restarted.  Are you sure that you want to install a System Server with no password" : {
-      "extractionState" : "manual",
+      "comment" : "Having a password is a good idea!",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -372,7 +364,6 @@
       }
     },
     "Option Change Requires a Restart" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -407,7 +398,6 @@
       }
     },
     "Please specify a Connect Host to establish a connection" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -541,10 +531,10 @@
 
     },
     "Quit Vine Server" : {
-
+      "comment" : "Quit Vine Server"
     },
     "Restart Server" : {
-      "extractionState" : "manual",
+      "comment" : "Restart Server",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -576,7 +566,6 @@
 
     },
     "Screen Resolution changed - Server Reinitialized" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -605,7 +594,6 @@
       }
     },
     "Server Running" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -634,7 +622,7 @@
       }
     },
     "Start Server" : {
-      "extractionState" : "manual",
+      "comment" : "Start Server",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -666,7 +654,6 @@
 
     },
     "Startup Item Configured (Started)" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -701,7 +688,6 @@
       }
     },
     "Startup Item Disabled (Stopped)" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -774,7 +760,6 @@
       }
     },
     "The server has stopped running. See Log (%d)\n" : {
-      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
