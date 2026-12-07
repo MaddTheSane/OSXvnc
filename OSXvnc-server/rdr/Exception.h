@@ -36,6 +36,7 @@ namespace rdr {
       }
     }
     virtual const char* str() const { return str_; }
+    virtual ~Exception() = default;
   };
 
   struct SystemException : public Exception {
@@ -52,18 +53,22 @@ namespace rdr {
       strncat(str_, buf, len-1-strlen(str_));
       strncat(str_, ")", len-1-strlen(str_));
     }
+    virtual ~SystemException() = default;
   };
 
   struct TimedOut : public Exception {
     TimedOut(const char* s=0) : Exception(s,"rdr::TimedOut") {}
+    virtual ~TimedOut() = default;
   };
 
   struct EndOfStream : public Exception {
     EndOfStream(const char* s=0) : Exception(s,"rdr::EndOfStream") {}
+    virtual ~EndOfStream() = default;
   };
 
   struct FrameException : public Exception {
     FrameException(const char* s=0) : Exception(s,"rdr::FrameException") {}
+    virtual ~FrameException() = default;
   };
 
 }

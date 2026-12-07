@@ -2,13 +2,34 @@
   "sourceLanguage" : "en",
   "strings" : {
     "Cancel" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
     },
     "Client Connected: " : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Client Connected: "
+          }
+        }
+      }
     },
     "Clients Connected: " : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clients Connected: "
+          }
+        }
+      }
     },
     "Connection invitation sent to Connect Host" : {
       "localizations" : {
@@ -16,6 +37,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Verbindungsanforderung an den Zielhost gesendet"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connection invitation sent to Connect Host"
           }
         },
         "fr" : {
@@ -57,11 +84,30 @@
               }
             }
           }
+        },
+        "ja" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "needs_review",
+                  "value" : "%luのクライアントを切断してVineサーバーを終了しますか？"
+                }
+              }
+            }
+          }
         }
       }
     },
     "Error sending invitation: %s" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error sending invitation: %s"
+          }
+        }
+      }
     },
     "Error: No Authorization" : {
       "localizations" : {
@@ -69,6 +115,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fehler: Fehlende Authorisierung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error: No Authorization"
           }
         },
         "fr" : {
@@ -92,7 +144,14 @@
       }
     },
     "Error: Unable to copy OSXvnc-server executable" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error: Unable to copy OSXvnc-server executable"
+          }
+        }
+      }
     },
     "Error: Unable To Setup Password File" : {
       "localizations" : {
@@ -100,6 +159,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fehler: Kann die Passwortdatei nicht ändern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error: Unable To Setup Password File"
           }
         },
         "fr" : {
@@ -123,10 +188,24 @@
       }
     },
     "Error: Unable To Setup Vine Server using launchd" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error: Unable To Setup Vine Server using launchd"
+          }
+        }
+      }
     },
     "Error: Unable to setup VineServer folder" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error: Unable to setup VineServer folder"
+          }
+        }
+      }
     },
     "Error: Unable To Write out Temporary Script File" : {
       "extractionState" : "manual",
@@ -192,7 +271,14 @@
       }
     },
     "Error: Valid VNC password required to start server" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error: Valid VNC password required to start server"
+          }
+        }
+      }
     },
     "Host Name" : {
       "localizations" : {
@@ -200,6 +286,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Host-Name"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Host Name"
           }
         },
         "fr" : {
@@ -230,6 +322,12 @@
             "value" : "Host-Namen"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Host Names"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -251,7 +349,14 @@
       }
     },
     "Initiating Reverse Connection To Host" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Initiating Reverse Connection To Host"
+          }
+        }
+      }
     },
     "IP Address" : {
       "localizations" : {
@@ -259,6 +364,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "IP-Adresse"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IP Address"
           }
         },
         "fr" : {
@@ -287,6 +398,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "IP-Adressen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IP Addresses"
           }
         },
         "fr" : {
@@ -344,13 +461,20 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "no password protection"
+            "value" : "No password protection"
           }
         }
       }
     },
     "No Clients Connected" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Clients Connected"
+          }
+        }
+      }
     },
     "No password has been specified for the System Server.  The System Server will automatically launch every time your machine is restarted.  Are you sure that you want to install a System Server with no password" : {
       "comment" : "Having a password is a good idea!",
@@ -403,6 +527,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bitte einen Zielhost angeben, um eine Verbindung aufbauen zu können"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Please specify a Connect Host to establish a connection"
           }
         },
         "fr" : {
@@ -465,19 +595,47 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "translated",
+            "state" : "needs_review",
+            "value" : "Eventuell läuft der OSXvnc-Server bereits als Startobjekt."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Probablement car Vine serveur est déjà lançé comme service de démarrage"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Probabilmente perché il server Vine è già avviato all'avvio del Mac"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vine サーバが既に起動項目として起動している可能性があります。"
+          }
+        }
+      }
+    },
+    "Probably because the VNC server is already running as a Startup Item." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
             "value" : "Eventuell läuft der OSXvnc-Server bereits als Startobjekt."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "(You may already be running a System Server on this port)"
+            "value" : "Probably because the VNC server is already running as a Startup Item."
           }
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "translated",
+            "state" : "needs_review",
             "value" : "Probablement car Vine serveur est déjà lançé comme service de démarrage"
           }
         },
@@ -489,14 +647,11 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "translated",
+            "state" : "needs_review",
             "value" : "Vine サーバが既に起動項目として起動している可能性があります。"
           }
         }
       }
-    },
-    "Probably because the VNC server is already running as a Startup Item." : {
-
     },
     "Problem - Unable to store password to %@" : {
       "extractionState" : "manual",
@@ -528,10 +683,25 @@
       }
     },
     "Quit" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit"
+          }
+        }
+      }
     },
     "Quit Vine Server" : {
-      "comment" : "Quit Vine Server"
+      "comment" : "Quit Vine Server",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit Vine Server"
+          }
+        }
+      }
     },
     "Restart Server" : {
       "comment" : "Restart Server",
@@ -540,6 +710,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Server-Neustart"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart Server"
           }
         },
         "fr" : {
@@ -563,7 +739,14 @@
       }
     },
     "Restart System Server" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart System Server"
+          }
+        }
+      }
     },
     "Screen Resolution changed - Server Reinitialized" : {
       "localizations" : {
@@ -571,6 +754,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bildschirmauflösung geändert - Server-Reinitialisierung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screen Resolution changed - Server Reinitialized"
           }
         },
         "fr" : {
@@ -599,6 +788,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Der Server wurde aktiviert"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server Running"
           }
         },
         "fr" : {
@@ -630,6 +825,12 @@
             "value" : "Server starten"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start Server"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -651,7 +852,14 @@
       }
     },
     "Start System Server" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start System Server"
+          }
+        }
+      }
     },
     "Startup Item Configured (Started)" : {
       "localizations" : {
@@ -722,7 +930,14 @@
       }
     },
     "System Server" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System Server"
+          }
+        }
+      }
     },
     "The server has stopped running." : {
       "extractionState" : "manual",
@@ -731,12 +946,6 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Der Server wurde beendet."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The server has stopped running"
           }
         },
         "fr" : {
@@ -765,6 +974,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Der Server wurde beendet. Siehe Protokoll (%d)\n"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The server has stopped running. See Log (%d)\n"
           }
         },
         "fr" : {
@@ -852,13 +1067,26 @@
       }
     },
     "Unable to find open port 5900-5909" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to find open port 5900-5909"
+          }
+        }
+      }
     },
     "Valid VNC password required to start server" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valid VNC password required to start server"
+          }
+        }
+      }
     },
     "Vine Server can't listen on the specified port (%d)." : {
-      "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
