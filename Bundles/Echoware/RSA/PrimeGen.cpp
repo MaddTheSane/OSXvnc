@@ -1,13 +1,13 @@
 /*
 IgorSharov@rambler.ru
 */
-#include "stdafx.h"
+#include "StdAfx.h"
 #include <time.h>
 #include "HNumber.h"
-#include "HNFunct.h"
+#include "Hnfunct.h"
 #include "Operator.h"
-#include "MyPrint.h"
-#include "CommonF.h"
+#include "Myprint.h"
+#include "Commonf.h"
 #include "MyTypes.h"
 
 #define MaxInt (int)(2147483647)

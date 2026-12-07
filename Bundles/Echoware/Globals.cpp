@@ -123,10 +123,10 @@ int CGlobals::ParseFormattedID(char *szBuffer, int len, char* szPartner)
 	memset(szPartner, 0, len);
 	if (szBuffer + APP_ID_OFFSET != NULL)
 	{
-		sprintf(szPartner, "%s:%s", szBuffer, szBuffer + APP_ID_OFFSET);
+		snprintf(szPartner, len, "%s:%s", szBuffer, szBuffer + APP_ID_OFFSET);
 	}
 	else
-		sprintf(szPartner, "%s", szBuffer);
+		snprintf(szPartner, len, "%s", szBuffer);
 	return ID_STRING_SIZE;
 }
 //-----------------------------------------------------------------------------------------

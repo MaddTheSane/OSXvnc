@@ -3,18 +3,18 @@ Programs of the superbig random numbers generation.
 
 IgorSharov@rambler.ru
 */
-#include "stdafx.h"
+#include "StdAfx.h"
 //#include <conio.h>
 #include <math.h>
 #include <string.h>
 #include <time.h>
 
 #include "HNumber.h"
-#include "HNfunct.h"
-#include "commonf.h"
-#include "operator.h"
-#include "GSimply.h"
-#include "MyPrint.h"
+#include "Hnfunct.h"
+#include "Commonf.h"
+#include "Operator.h"
+#include "Gsimply.h"
+#include "Myprint.h"
 #include "Profiler.h"
 
 // For measurement of an operating time of the program

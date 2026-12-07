@@ -1,6 +1,6 @@
 // Key_main.cpp : Defines the entry point for the console application.
 //
-#include "stdafx.h"
+#include "StdAfx.h"
 //#include <conio.h>
 #include <stdlib.h>
 #include <stdio.h>

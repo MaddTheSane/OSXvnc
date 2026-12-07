@@ -39,7 +39,7 @@
 
 #include "stdafx.h"
 //#include "afx.h"
-#include "iostream"
+#include <iostream>
 //#include "windows.h"
 #include <stdio.h>
 #include <string.h>
@@ -70,7 +70,7 @@ typedef CC_MD4_CTX MD4_CTX;
 #include <sys/socket.h>
 #include "EchoToOSX.h"
 
-#define printf
+#define printf(...)
 
 //typedef unsigned __int8		uint8_t;
 //typedef unsigned __int16	uint16_t;
@@ -214,7 +214,7 @@ void base64(unsigned char *out, const unsigned char *in, int len)
 int unbase64(char *out, const char *in, int maxlen)
 {
     int len = 0;
-    register unsigned char digit1, digit2, digit3, digit4;
+	unsigned char digit1, digit2, digit3, digit4;
     if (in[0] == '+' && in[1] == ' ')
 		in += 2;
     if (*in == '\r')
@@ -482,7 +482,7 @@ int ntlmv2_prepare_type3()
 {
 	int i, j;
 	int passlen = 0;
-	int userdomainlen=0;
+	size_t userdomainlen=0;
 	unsigned char passdigest[16];
 	unsigned char userdomaindigest[16];
 	unsigned char respdigest[16];
@@ -629,7 +629,7 @@ int ntlmv2_prepare_type3()
 
 int ntlmv2_build_type3()
 {
-	int totalLen=0;
+	size_t totalLen=0;
 	int size=1, index=0;
 	ntlmv2_type3 *type3;
 	unsigned char *ptr;
@@ -761,7 +761,7 @@ int DoNTLMv2
 	char buf[MAX_BUFFER_SIZE];
 	char logstr[512];
 	char*bufPtr=NULL;
-	int numRead, numWrite;
+	size_t numRead, numWrite;
 
 	memset(buf, 0 , sizeof(buf));
 	memset(ntlmv2_type1_buffer, 0 , sizeof(ntlmv2_type1_buffer));
@@ -789,8 +789,8 @@ int DoNTLMv2
 	//
 	// Send msg1
 	//
-	sprintf(buf, "CONNECT %s:%hu HTTP/1.0\r\nProxy-Authorization: NTLM %s\r\n", destIp, destPort, ntlmv2_type1_buffer);
-	sprintf( buf, "%sProxy-Connection: Keep-Alive\r\n\r\n", buf );
+	snprintf(buf, sizeof(buf), "CONNECT %s:%hu HTTP/1.0\r\nProxy-Authorization: NTLM %s\r\n", destIp, destPort, ntlmv2_type1_buffer);
+	snprintf( buf, sizeof(buf), "%sProxy-Connection: Keep-Alive\r\n\r\n", buf );
 
 	numWrite = send(fd, buf, strlen(buf), 0);
 	if (numWrite <=0)
@@ -799,7 +799,7 @@ int DoNTLMv2
 		return -1;
     }
 
-	sprintf(logstr, "Dll : DoNTLMv2: Sent type1msg buf(Actual:%d/Sent:%d)=%s", strlen(buf), numWrite, buf);
+	snprintf(logstr, sizeof(logstr), "Dll : DoNTLMv2: Sent type1msg buf(Actual:%zu/Sent:%zu)=%s", strlen(buf), numWrite, buf);
 	printf(logstr);
 
 	memset(buf, 0, sizeof(buf));
@@ -832,8 +832,8 @@ int DoNTLMv2
 	printf("ntlmv2_type3_buffer=%s\n", ntlmv2_type3_buffer);
 
 	memset(buf, 0, sizeof(buf));
-	sprintf(buf, "CONNECT %s:%hu HTTP/1.0\r\nProxy-Authorization: NTLM %s\r\n", destIp, destPort, ntlmv2_type3_buffer);
-	sprintf( buf, "%sProxy-Connection: Keep-Alive\r\n\r\n", buf );
+	snprintf(buf, sizeof(buf), "CONNECT %s:%hu HTTP/1.0\r\nProxy-Authorization: NTLM %s\r\n", destIp, destPort, ntlmv2_type3_buffer);
+	snprintf( buf, sizeof(buf), "%sProxy-Connection: Keep-Alive\r\n\r\n", buf );
 
 	//
 	// Send msg3
@@ -845,7 +845,7 @@ int DoNTLMv2
 		return -1;
     }
 
-	sprintf(logstr, "Dll : DoNTLMv2: Sent type3msg buf(Actual:%d/Sent:%d)=%s", strlen(buf), numWrite, buf);
+	snprintf(logstr, sizeof(logstr), "Dll : DoNTLMv2: Sent type3msg buf(Actual:%zu/Sent:%zu)=%s", strlen(buf), numWrite, buf);
 	printf(logstr);
 
 	memset(buf, 0, sizeof(buf));

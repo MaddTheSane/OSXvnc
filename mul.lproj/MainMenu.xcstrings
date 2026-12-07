@@ -22,6 +22,12 @@
             "state" : "new",
             "value" : "Connection"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Général"
+          }
         }
       }
     },
@@ -33,6 +39,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Display Number for VNC Server\nNote: This number+5900 is the port that will be used"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mot de passe requis pour autoriser la connection des clients"
           }
         }
       }
@@ -232,6 +244,12 @@
             "state" : "new",
             "value" : "Name that the VNC viewer will see for this server."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nom d'affichage renvoyé par le client VNC"
+          }
         }
       }
     },
@@ -261,6 +279,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Name that the VNC viewer will see for this server."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nom d'affichage renvoyé par le client VNC"
           }
         }
       }

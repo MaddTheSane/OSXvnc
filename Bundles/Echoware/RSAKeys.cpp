@@ -50,7 +50,7 @@ void CRSAKeys::GenerateRandomPrivateKey(char* pKey)
 		randomNo = rand() * rand();
 		temp[index] = randomNo;
 	}
-	snprintf(pKey, RSA_PRIVATE_KEY, "%08lx%08lx%08lx%08lx%08lx", temp[0], temp[1], temp[2], temp[3], temp[4]);
+	snprintf(pKey, RSA_PRIVATE_KEY + 1, "%08lx%08lx%08lx%08lx%08lx", temp[0], temp[1], temp[2], temp[3], temp[4]);
 	pKey[RSA_PRIVATE_KEY] ='\0';
 }
 

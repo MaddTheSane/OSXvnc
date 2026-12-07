@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="23094" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="25408" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
     <dependencies>
         <deployment identifier="macosx"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="23094"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="25408"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
@@ -40,7 +40,7 @@
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES" resizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="9" y="428" width="473" height="296"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="949"/>
             <view key="contentView" autoresizesSubviews="NO" id="6">
                 <rect key="frame" x="0.0" y="0.0" width="473" height="296"/>
                 <autoresizingMask key="autoresizingMask"/>
@@ -219,7 +219,7 @@
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="73" y="553" width="442" height="171"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="949"/>
             <view key="contentView" autoresizesSubviews="NO" id="202">
                 <rect key="frame" x="0.0" y="0.0" width="442" height="171"/>
                 <autoresizingMask key="autoresizingMask"/>
@@ -228,7 +228,7 @@
                         <rect key="frame" x="17" y="16" width="408" height="155"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <view key="contentView" id="lpT-SY-HbT">
-                            <rect key="frame" x="4" y="5" width="400" height="135"/>
+                            <rect key="frame" x="0.0" y="0.0" width="408" height="143"/>
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
                                 <textField focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="214">
@@ -314,42 +314,34 @@
                                         <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                     </textFieldCell>
                                 </textField>
-                                <matrix verticalHuggingPriority="750" fixedFrame="YES" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="207">
-                                    <rect key="frame" x="235" y="6" width="164" height="32"/>
+                                <button tag="-1" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="n42-oX-2ra">
+                                    <rect key="frame" x="223" y="6" width="82" height="32"/>
                                     <autoresizingMask key="autoresizingMask"/>
-                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
-                                    <size key="cellSize" width="82" height="32"/>
-                                    <buttonCell key="prototype" type="push" title="Button" bezelStyle="rounded" alignment="center" borderStyle="border" tag="-1" inset="2" id="354">
+                                    <buttonCell key="cell" type="push" title="Cancel" bezelStyle="rounded" alignment="center" state="on" borderStyle="border" inset="2" id="208">
                                         <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                                         <font key="font" metaFont="system"/>
-                                    </buttonCell>
-                                    <cells>
-                                        <column>
-                                            <buttonCell type="push" title="Cancel" bezelStyle="rounded" alignment="center" state="on" borderStyle="border" inset="2" id="208">
-                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                                                <font key="font" metaFont="system"/>
-                                                <string key="keyEquivalent" base64-UTF8="YES">
+                                        <string key="keyEquivalent" base64-UTF8="YES">
 Gw
 </string>
-                                                <connections>
-                                                    <action selector="cancelAdvancedSettings:" target="-2" id="257"/>
-                                                </connections>
-                                            </buttonCell>
-                                        </column>
-                                        <column>
-                                            <buttonCell type="push" title="Set" bezelStyle="rounded" alignment="center" borderStyle="border" tag="1" inset="2" id="209">
-                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                                                <font key="font" metaFont="system"/>
-                                                <string key="keyEquivalent" base64-UTF8="YES">
+                                        <connections>
+                                            <action selector="cancelAdvancedSettings:" target="-2" id="257"/>
+                                        </connections>
+                                    </buttonCell>
+                                </button>
+                                <button tag="-1" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="HbT-re-URe">
+                                    <rect key="frame" x="317" y="6" width="82" height="32"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <buttonCell key="cell" type="push" title="Set" bezelStyle="rounded" alignment="center" borderStyle="border" tag="1" inset="2" id="209">
+                                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                        <font key="font" metaFont="system"/>
+                                        <string key="keyEquivalent" base64-UTF8="YES">
 DQ
 </string>
-                                                <connections>
-                                                    <action selector="completeAdvancedSettings:" target="-2" id="258"/>
-                                                </connections>
-                                            </buttonCell>
-                                        </column>
-                                    </cells>
-                                </matrix>
+                                        <connections>
+                                            <action selector="completeAdvancedSettings:" target="-2" id="258"/>
+                                        </connections>
+                                    </buttonCell>
+                                </button>
                             </subviews>
                         </view>
                     </box>
@@ -364,13 +356,13 @@ DQ
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="83" y="562" width="396" height="162"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="949"/>
             <view key="contentView" autoresizesSubviews="NO" id="204">
-                <rect key="frame" x="0.0" y="0.0" width="396" height="150"/>
+                <rect key="frame" x="0.0" y="0.0" width="396" height="163"/>
                 <autoresizingMask key="autoresizingMask"/>
                 <subviews>
                     <button tag="-1" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="pZU-Ce-T06">
-                        <rect key="frame" x="247" y="12" width="76" height="32"/>
+                        <rect key="frame" x="247" y="19" width="66" height="24"/>
                         <buttonCell key="cell" type="push" title="Cancel" bezelStyle="rounded" alignment="center" state="on" borderStyle="border" inset="2" id="221">
                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                             <font key="font" metaFont="system"/>
@@ -383,7 +375,7 @@ Gw
                         </buttonCell>
                     </button>
                     <button tag="-1" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="OKW-s7-7Rw">
-                        <rect key="frame" x="323" y="12" width="59" height="32"/>
+                        <rect key="frame" x="327" y="19" width="48" height="24"/>
                         <buttonCell key="cell" type="push" title="Add" bezelStyle="rounded" alignment="center" borderStyle="border" tag="1" inset="2" id="220">
                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                             <font key="font" metaFont="system"/>
@@ -396,7 +388,7 @@ DQ
                         </buttonCell>
                     </button>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="oHu-X6-a8V">
-                        <rect key="frame" x="194" y="109" width="182" height="21"/>
+                        <rect key="frame" x="183" y="119" width="193" height="24"/>
                         <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" drawsBackground="YES" id="225">
                             <font key="font" metaFont="system"/>
                             <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
@@ -404,7 +396,7 @@ DQ
                         </textFieldCell>
                     </textField>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="mD7-PV-5LW">
-                        <rect key="frame" x="194" y="78" width="182" height="21"/>
+                        <rect key="frame" x="183" y="85" width="193" height="24"/>
                         <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" tag="1" drawsBackground="YES" id="223">
                             <font key="font" metaFont="system"/>
                             <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
@@ -412,7 +404,7 @@ DQ
                         </textFieldCell>
                     </textField>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="eve-Ph-uLP">
-                        <rect key="frame" x="194" y="47" width="182" height="21"/>
+                        <rect key="frame" x="183" y="51" width="193" height="24"/>
                         <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" tag="2" drawsBackground="YES" id="224" customClass="NSSecureTextFieldCell">
                             <font key="font" metaFont="system"/>
                             <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
@@ -420,7 +412,7 @@ DQ
                         </textFieldCell>
                     </textField>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="TFy-PP-BSy">
-                        <rect key="frame" x="68" y="112" width="120" height="16"/>
+                        <rect key="frame" x="57" y="123" width="120" height="16"/>
                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Echo Server(:port):" id="228">
                             <font key="font" metaFont="system"/>
                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -428,7 +420,7 @@ DQ
                         </textFieldCell>
                     </textField>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="FBU-1j-K9G">
-                        <rect key="frame" x="118" y="81" width="70" height="16"/>
+                        <rect key="frame" x="107" y="89" width="70" height="16"/>
                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" tag="1" title="Username:" id="227">
                             <font key="font" metaFont="system"/>
                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -436,7 +428,7 @@ DQ
                         </textFieldCell>
                     </textField>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="8mq-v4-P0h">
-                        <rect key="frame" x="122" y="50" width="66" height="16"/>
+                        <rect key="frame" x="111" y="55" width="66" height="16"/>
                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" tag="2" title="Password:" id="229">
                             <font key="font" metaFont="system"/>
                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -478,13 +470,13 @@ DQ
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="485" y="558" width="396" height="162"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="949"/>
             <view key="contentView" autoresizesSubviews="NO" id="275">
-                <rect key="frame" x="0.0" y="0.0" width="396" height="151"/>
+                <rect key="frame" x="0.0" y="0.0" width="396" height="164"/>
                 <autoresizingMask key="autoresizingMask"/>
                 <subviews>
                     <button tag="-1" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="PgI-D2-k4S">
-                        <rect key="frame" x="223" y="13" width="76" height="32"/>
+                        <rect key="frame" x="223" y="20" width="66" height="24"/>
                         <buttonCell key="cell" type="push" title="Cancel" bezelStyle="rounded" alignment="center" state="on" borderStyle="border" inset="2" id="281">
                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                             <font key="font" metaFont="system"/>
@@ -497,7 +489,7 @@ Gw
                         </buttonCell>
                     </button>
                     <button tag="-1" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="WsI-b1-hsp">
-                        <rect key="frame" x="297" y="13" width="86" height="32"/>
+                        <rect key="frame" x="301" y="20" width="75" height="24"/>
                         <buttonCell key="cell" type="push" title="Connect" bezelStyle="rounded" alignment="center" borderStyle="border" tag="1" inset="2" id="282">
                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                             <font key="font" metaFont="system"/>
@@ -510,7 +502,7 @@ DQ
                         </buttonCell>
                     </button>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="zFA-D4-VK9">
-                        <rect key="frame" x="54" y="113" width="81" height="16"/>
+                        <rect key="frame" x="54" y="124" width="81" height="16"/>
                         <textFieldCell key="cell" enabled="NO" sendsActionOnEndEditing="YES" alignment="right" title="Echo Server:" id="278">
                             <font key="font" metaFont="system"/>
                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -518,7 +510,7 @@ DQ
                         </textFieldCell>
                     </textField>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="ear-eT-Xhg">
-                        <rect key="frame" x="65" y="82" width="70" height="16"/>
+                        <rect key="frame" x="65" y="90" width="70" height="16"/>
                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" tag="1" title="Username:" id="279">
                             <font key="font" metaFont="system"/>
                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -526,7 +518,7 @@ DQ
                         </textFieldCell>
                     </textField>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="5AG-bt-Ezd">
-                        <rect key="frame" x="69" y="51" width="66" height="16"/>
+                        <rect key="frame" x="69" y="56" width="66" height="16"/>
                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" tag="2" title="Password:" id="277">
                             <font key="font" metaFont="system"/>
                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -534,7 +526,7 @@ DQ
                         </textFieldCell>
                     </textField>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="qNz-Cr-7WV">
-                        <rect key="frame" x="141" y="110" width="235" height="21"/>
+                        <rect key="frame" x="141" y="120" width="235" height="24"/>
                         <constraints>
                             <constraint firstAttribute="width" constant="235" id="Hpi-bj-vs8"/>
                         </constraints>
@@ -545,7 +537,7 @@ DQ
                         </textFieldCell>
                     </textField>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Fzj-JV-L0q">
-                        <rect key="frame" x="141" y="79" width="235" height="21"/>
+                        <rect key="frame" x="141" y="86" width="235" height="24"/>
                         <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" tag="1" drawsBackground="YES" id="286">
                             <font key="font" metaFont="system"/>
                             <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
@@ -553,7 +545,7 @@ DQ
                         </textFieldCell>
                     </textField>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="GNr-BS-Nww">
-                        <rect key="frame" x="141" y="48" width="235" height="21"/>
+                        <rect key="frame" x="141" y="52" width="235" height="24"/>
                         <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" tag="2" drawsBackground="YES" id="285" customClass="NSSecureTextFieldCell">
                             <font key="font" metaFont="system"/>
                             <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>

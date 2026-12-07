@@ -1,6 +1,6 @@
-#include "StdAfx.h"
-#include "echosrvdatachannel.h"
-#include "localdatachannel.h"
+#include "stdafx.h"
+#include "EchoSrvDataChannel.h"
+#include "LocalDataChannel.h"
 #include "NetPacket.h"
 #include "DataChannel.h"
 

@@ -82,7 +82,7 @@ void CMyDllProxyInfo::WaitForStatus(int status, int timeout, int interval)
 	}
 }
 
-char* CMyDllProxyInfo::getStatusString()
+const char* CMyDllProxyInfo::getStatusString()
 {
 	if (m_pDllProxyInfo)
 	{
@@ -93,6 +93,8 @@ char* CMyDllProxyInfo::getStatusString()
 				return "Connecting...";
 			case Removing:
 				return "Removing...";
+			default:
+				break;
 		}
 
 		int status = (int)m_pDllProxyInfo->GetStatus();

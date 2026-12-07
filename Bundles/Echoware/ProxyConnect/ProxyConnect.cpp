@@ -948,7 +948,7 @@ int CProxyConnect::AnalyzeHttpProxy(APISocket::CSocket sock, const char* destIp,
 		return -1;
     }
 
-	snprintf(logstr, sizeof(logstr), "Dll : AnalyzeHttpProxy: Sent buf(Actual:%d/Sent:%d)=%s", strlen(buf), numWrite, buf);
+	snprintf(logstr, sizeof(logstr), "Dll : AnalyzeHttpProxy: Sent buf(Actual:%zu/Sent:%d)=%s", strlen(buf), numWrite, buf);
 
 
 	//

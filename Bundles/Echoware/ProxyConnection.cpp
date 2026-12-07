@@ -1,4 +1,4 @@
-#include "StdAfx.h"
+#include "stdafx.h"
 #include "ProxyConnection.h"
 #include "DllProxyInfo.h"
 #include "ACConnection.h"

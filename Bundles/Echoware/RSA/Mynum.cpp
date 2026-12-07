@@ -4,9 +4,9 @@ Bolshie chisla so znakom
 v2.0
 */
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "MyNum.h"
-#include "HNFunct.h"
+#include "Hnfunct.h"
 #include "Operator.h"
 
 MyNum::MyNum()

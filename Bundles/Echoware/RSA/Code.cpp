@@ -1,11 +1,11 @@
-#include "stdafx.h"
+#include "StdAfx.h"
 //#include <mem.h>
 #include <string.h>
 
 #include "HNumber.h"
-#include "GSimply.h"
+#include "Gsimply.h"
 #include "Operator.h"
-#include "HNFunct.h"
+#include "Hnfunct.h"
 
 int Encode(unsigned char *msg, int msgLen, HugeNumber &FirstHalf, HugeNumber &SecondHalf)
 // function returns:

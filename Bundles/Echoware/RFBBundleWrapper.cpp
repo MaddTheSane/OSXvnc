@@ -492,7 +492,7 @@ void CRFBBundleWrapper::loadLoggingOptions(NSUserDefaults* suDefaults)
 	//
 
 	//converto from NSString to char*
-	int len_logFile = [logFile lengthOfBytesUsingEncoding:NSUTF8StringEncoding];
+	NSInteger len_logFile = [logFile lengthOfBytesUsingEncoding:NSUTF8StringEncoding];
 	char pLogFile[len_logFile + 1];
 	strncpy(pLogFile, [logFile UTF8String], len_logFile);
 	pLogFile[len_logFile] = '\0';

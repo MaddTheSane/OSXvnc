@@ -202,7 +202,7 @@ static EchoController *sharedEchoController;
 		//
 
 		//converto from NSString to char*
-		int len_logFile = [logFile lengthOfBytesUsingEncoding:NSUTF8StringEncoding];
+		NSInteger len_logFile = [logFile lengthOfBytesUsingEncoding:NSUTF8StringEncoding];
 		char pLogFile[len_logFile + 1];
 		strncpy(pLogFile, [logFile UTF8String], len_logFile);
 		pLogFile[len_logFile] = '\0';
@@ -377,16 +377,14 @@ static EchoController *sharedEchoController;
 	[usernameField setStringValue: username_default];
 	[passwordField setStringValue: password_default];
 }
-	[NSApp beginSheet:addServerWindow
-	   modalForWindow:[echoServersView window]
-		modalDelegate:self
-	   didEndSelector:NULL
-		  contextInfo:NULL];
+	[[echoServersView window] beginSheet:addServerWindow completionHandler:^(NSModalResponse returnCode) {
+		
+	}];
 }
 
 - (IBAction)cancelAddServer:(id)sender
 {
-	[NSApp endSheet:addServerWindow returnCode:NSAlertAlternateReturn];
+	[[echoServersView window] endSheet:addServerWindow returnCode:NSModalResponseCancel];
 	[addServerWindow orderOut:self];
 }
 
@@ -415,7 +413,7 @@ static EchoController *sharedEchoController;
 		[echoServers addObject:newEchoServer];
 	}
 
-	[NSApp endSheet:addServerWindow returnCode:NSAlertDefaultReturn];
+	[[echoServersView window] endSheet:addServerWindow returnCode:NSModalResponseOK];
 	[addServerWindow orderOut:self];
 
 	[self createEchoServerFromDictionary: newEchoServer];
@@ -449,16 +447,14 @@ static EchoController *sharedEchoController;
 
 - (IBAction)advancedSettings:(id)sender
 {
-	[NSApp beginSheet:advancedSettingsWindow
-	  modalForWindow:[echoServersView window]
-	   modalDelegate:self
-	  didEndSelector:NULL
-		 contextInfo:NULL];
+	[[echoServersView window] beginSheet:advancedSettingsWindow completionHandler:^(NSModalResponse returnCode) {
+		
+	}];
 }
 
 - (IBAction)cancelAdvancedSettings:(id)sender
 {
-	[NSApp endSheet:advancedSettingsWindow returnCode:NSAlertAlternateReturn];
+	[[echoServersView window] endSheet:advancedSettingsWindow returnCode:NSModalResponseCancel];
 	[advancedSettingsWindow orderOut:self];
 	[self loadProxyFields];
 }
@@ -482,7 +478,7 @@ static EchoController *sharedEchoController;
 	[[NSUserDefaults standardUserDefaults] synchronize];
 	[self loadProxyFields];
 
-	[NSApp endSheet:advancedSettingsWindow returnCode:NSAlertDefaultReturn];
+	[[echoServersView window] endSheet:advancedSettingsWindow returnCode:NSModalResponseOK];
 	[advancedSettingsWindow orderOut:self];
 }
 
@@ -492,8 +488,8 @@ static EchoController *sharedEchoController;
 
 	[proxyUsername setEnabled:enabled];
 	[proxyPassword setEnabled:enabled];
-	[proxyUsernameLabel setTextColor:(enabled ? [NSColor blackColor] : [NSColor grayColor])];
-	[proxyPasswordLabel setTextColor:(enabled ? [NSColor blackColor] : [NSColor grayColor])];
+	[proxyUsernameLabel setTextColor:(enabled ? [NSColor textColor] : [NSColor systemGrayColor])];
+	[proxyPasswordLabel setTextColor:(enabled ? [NSColor textColor] : [NSColor systemGrayColor])];
 }
 
 - (IBAction)disableEcho:(id)sender
@@ -569,24 +565,22 @@ static EchoController *sharedEchoController;
 		[usernameField_edit setStringValue: username];
 		[passwordField_edit setStringValue: password];
 
-		[NSApp beginSheet:editServerWindow
-			modalForWindow:[echoServersView window]
-			modalDelegate:self
-			didEndSelector:NULL
-			contextInfo:NULL];
+		[[echoServersView window] beginSheet:editServerWindow completionHandler:^(NSModalResponse returnCode) {
+			
+		}];
 	}
 }
 
 - (IBAction)cancelEditServer:(id)sender
 {
-	[NSApp endSheet:editServerWindow returnCode:NSAlertAlternateReturn];
+	[[echoServersView window] endSheet:editServerWindow returnCode:NSModalResponseCancel];
 	[editServerWindow orderOut:self];
 }
 
 - (IBAction)completeEditServer:(id)sender
 {
 	[editServerWindow makeFirstResponder:[editServerWindow nextResponder]];
-	[NSApp endSheet:editServerWindow returnCode:NSAlertDefaultReturn];
+	[[echoServersView window] endSheet:editServerWindow returnCode:NSModalResponseOK];
 	[editServerWindow orderOut:self];
 
 	if (m_nEditIndex >= 0)

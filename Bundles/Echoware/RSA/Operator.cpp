@@ -1,7 +1,7 @@
 /*
 IgorSharov@rambler.ru
 */
-#include "stdafx.h"
+#include "StdAfx.h"
 
 #include "HNumber.h"
 

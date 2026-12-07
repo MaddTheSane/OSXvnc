@@ -33,7 +33,7 @@ BOOL DllMain( HANDLE hModule, DWORD  ul_reason_for_call, LPVOID lpReserved ) {
 
 #define ECHOWARE_VERSION		"1.926"
 
-extern "C" ECHOWARE_API char* GetDllVersion()
+extern "C" ECHOWARE_API const char* GetDllVersion()
 {
 	return ECHOWARE_VERSION;
 }

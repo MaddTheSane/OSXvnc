@@ -1,7 +1,7 @@
 /*
 IgorSharov@rambler.ru
 */
-#include "stdafx.h"
+#include "StdAfx.h"
 #include <time.h>
 //#include <conio.h>
 #include <stdlib.h>
@@ -9,12 +9,12 @@ IgorSharov@rambler.ru
 
 #include "MyTypes.h"
 #include "Function.h"
-#include "CommonF.h"
-#include "HNfunct.h"
+#include "Commonf.h"
+#include "Hnfunct.h"
 #include "Operator.h"
-#include "MyPrint.h"
+#include "Myprint.h"
 #include "MyNum.h"
-#include "GSimply.h"
+#include "Gsimply.h"
 
 #define CLK_TCK   CLOCKS_PER_SEC
 

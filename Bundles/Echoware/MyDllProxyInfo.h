@@ -38,5 +38,5 @@ class CMyDllProxyInfo
 		bool isStatusChanged(int newStatus);
 
 		void WaitForStatus(int status, int timeout = 0, int interval = 50000);
-		char* getStatusString();
+		const char* getStatusString();
 };

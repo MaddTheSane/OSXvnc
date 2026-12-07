@@ -1,5 +1,5 @@
-#include "StdAfx.h"
-#include "locallistener.h"
+#include "stdafx.h"
+#include "LocalListener.h"
 #include "DataChannel.h"
 
 CLocalListener::CLocalListener(CDataChannel* pDataChannel)

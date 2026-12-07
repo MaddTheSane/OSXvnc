@@ -1,6 +1,6 @@
 #include "stdafx.h"
 #include "DllProxyInfo.h"
-#include "globals.h"
+#include "Globals.h"
 
 CDllProxyInfo::CDllProxyInfo()
 :	m_strName("")

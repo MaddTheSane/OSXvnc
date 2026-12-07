@@ -1,5 +1,5 @@
 
-#include "StdAfx.h"
+#include "stdafx.h"
 #include "LocalDataChannel.h"
 #include "DataChannel.h"
 #include "Globals.h"

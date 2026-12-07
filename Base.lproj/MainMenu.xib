@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="23094" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="25408" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="23094"/>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="25408"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
@@ -18,7 +19,7 @@
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="601" y="672" width="434" height="348"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="949"/>
             <value key="minSize" type="size" width="127" height="5"/>
             <view key="contentView" id="1509">
                 <rect key="frame" x="0.0" y="0.0" width="434" height="348"/>
@@ -125,11 +126,11 @@ Note: Same as Display Number+5900</string>
                                             <rect key="frame" x="29" y="54" width="366" height="121"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="NGi-6l-1cZ">
-                                                <rect key="frame" x="4" y="5" width="358" height="101"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="366" height="109"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <textField focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1539">
-                                                        <rect key="frame" x="161" y="69" width="84" height="22"/>
+                                                        <rect key="frame" x="161" y="77" width="92" height="22"/>
                                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                                         <string key="toolTip">Password required to connect with VNC Clients
 Note: Password length is not preserved</string>
@@ -170,7 +171,7 @@ Note: Password length is not preserved</string>
                                                         </connections>
                                                     </matrix>
                                                     <button fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1545">
-                                                        <rect key="frame" x="27" y="6" width="379" height="18"/>
+                                                        <rect key="frame" x="27" y="14" width="379" height="18"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <buttonCell key="cell" type="check" title="Require Remote Login (SSH)" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="1546">
                                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
@@ -199,11 +200,11 @@ Note: Password length is not preserved</string>
                                             <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                             <string key="toolTip">Checking this box swaps the middle and right mouse buttons.  By convention the buttons sent by VNC client is in the opposite order as Mac OS X buttons.</string>
                                             <view key="contentView" id="vvI-AC-Rgd">
-                                                <rect key="frame" x="4" y="5" width="384" height="34"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="392" height="42"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <button translatesAutoresizingMaskIntoConstraints="NO" id="1576">
-                                                        <rect key="frame" x="12" y="5" width="204" height="18"/>
+                                                        <rect key="frame" x="12" y="13" width="212" height="18"/>
                                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                                         <buttonCell key="cell" type="check" title="Swap Mouse Buttons 2 and 3" bezelStyle="regularSquare" imagePosition="left" alignment="left" state="on" inset="2" id="1577">
                                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
@@ -220,7 +221,7 @@ Note: Password length is not preserved</string>
                                             <rect key="frame" x="19" y="162" width="392" height="98"/>
                                             <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                             <view key="contentView" id="IqN-to-8QS">
-                                                <rect key="frame" x="4" y="5" width="384" height="78"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="392" height="86"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <button translatesAutoresizingMaskIntoConstraints="NO" id="1579">
@@ -267,7 +268,7 @@ Any Input will un-dim the screen.</string>
                                             <rect key="frame" x="19" y="44" width="392" height="61"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="GdF-Jl-94f">
-                                                <rect key="frame" x="4" y="5" width="384" height="41"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="392" height="49"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <popUpButton toolTip="The keyboard layout that Vine Server uses to interpret keystrokes from a VNC viewer." verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1586">
@@ -312,7 +313,7 @@ Any Input will un-dim the screen.</string>
                                             <rect key="frame" x="19" y="37" width="392" height="123"/>
                                             <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                             <view key="contentView" id="nCC-6o-qMK">
-                                                <rect key="frame" x="4" y="5" width="384" height="101"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="392" height="111"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <matrix verticalHuggingPriority="750" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1550">
@@ -451,7 +452,7 @@ Any Input will un-dim the screen.</string>
                                             <rect key="frame" x="19" y="19" width="403" height="86"/>
                                             <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                             <view key="contentView" id="DRX-jY-fqU">
-                                                <rect key="frame" x="4" y="5" width="395" height="66"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="403" height="74"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <popUpButton toolTip="The OS level at which Vine Server interprets keyboard input from a VNC viewer." verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1597">
@@ -516,11 +517,11 @@ Any Input will un-dim the screen.</string>
                                             <rect key="frame" x="19" y="200" width="162" height="60"/>
                                             <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                             <view key="contentView" id="84T-ob-M1v">
-                                                <rect key="frame" x="4" y="5" width="154" height="40"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="162" height="48"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <popUpButton toolTip="Select to force the server to use an older protocol." verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1615">
-                                                        <rect key="frame" x="15" y="10" width="124" height="26"/>
+                                                        <rect key="frame" x="15" y="10" width="132" height="26"/>
                                                         <autoresizingMask key="autoresizingMask" widthSizable="YES"/>
                                                         <popUpButtonCell key="cell" type="push" title="Default (3.8)" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="1619" id="1616">
                                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
@@ -544,11 +545,11 @@ Any Input will un-dim the screen.</string>
                                             <rect key="frame" x="19" y="116" width="404" height="80"/>
                                             <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                             <view key="contentView" id="WH1-xk-HxX">
-                                                <rect key="frame" x="4" y="5" width="396" height="60"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="404" height="68"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1622">
-                                                        <rect key="frame" x="22" y="23" width="352" height="22"/>
+                                                        <rect key="frame" x="22" y="23" width="360" height="22"/>
                                                         <autoresizingMask key="autoresizingMask" widthSizable="YES"/>
                                                         <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" drawsBackground="YES" id="1623">
                                                             <font key="font" metaFont="system"/>
@@ -758,6 +759,7 @@ DQ
                     </menu>
                 </menuItem>
             </items>
+            <point key="canvasLocation" x="-1114" y="-622"/>
         </menu>
         <customObject id="1668" customClass="VNCController">
             <connections>
@@ -863,7 +865,7 @@ DQ
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES" resizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="191" y="684" width="408" height="337"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="949"/>
             <value key="minSize" type="size" width="350" height="330"/>
             <view key="contentView" id="1678">
                 <rect key="frame" x="0.0" y="0.0" width="408" height="337"/>
@@ -920,14 +922,14 @@ DQ
                         <rect key="frame" x="14" y="172" width="377" height="74"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                         <view key="contentView" id="zDW-8G-rc6">
-                            <rect key="frame" x="4" y="5" width="369" height="54"/>
+                            <rect key="frame" x="0.0" y="0.0" width="377" height="62"/>
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
                                 <scrollView fixedFrame="YES" borderType="none" autohidesScrollers="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" hasHorizontalScroller="NO" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1687">
-                                    <rect key="frame" x="11" y="2" width="354" height="51"/>
+                                    <rect key="frame" x="11" y="2" width="362" height="59"/>
                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                     <clipView key="contentView" autoresizesSubviews="NO" drawsBackground="NO" copiesOnScroll="NO" id="Fg5-NT-tqu">
-                                        <rect key="frame" x="0.0" y="0.0" width="354" height="51"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="362" height="59"/>
                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                         <subviews>
                                             <matrix verticalHuggingPriority="750" fixedFrame="YES" mode="track" selectionByRect="NO" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1690">
@@ -986,11 +988,11 @@ DQ
                         <rect key="frame" x="14" y="247" width="377" height="80"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                         <view key="contentView" id="47s-8l-G0w">
-                            <rect key="frame" x="4" y="5" width="369" height="60"/>
+                            <rect key="frame" x="0.0" y="0.0" width="377" height="68"/>
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
                                 <textField toolTip="Host Name that can be used to refer to this machine" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1684">
-                                    <rect key="frame" x="11" y="11" width="345" height="45"/>
+                                    <rect key="frame" x="11" y="11" width="353" height="53"/>
                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                     <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" sendsActionOnEndEditing="YES" alignment="left" id="1685">
                                         <font key="font" metaFont="cellTitle"/>
@@ -1008,11 +1010,11 @@ Host Name3</string>
                         <rect key="frame" x="14" y="120" width="377" height="50"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                         <view key="contentView" id="102-xM-zuw">
-                            <rect key="frame" x="4" y="5" width="369" height="30"/>
+                            <rect key="frame" x="0.0" y="0.0" width="377" height="38"/>
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
                                 <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="33" translatesAutoresizingMaskIntoConstraints="NO" id="1697">
-                                    <rect key="frame" x="280" y="8" width="37" height="17"/>
+                                    <rect key="frame" x="288" y="8" width="37" height="17"/>
                                     <autoresizingMask key="autoresizingMask" flexibleMinX="YES"/>
                                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Port:" id="1698">
                                         <font key="font" metaFont="cellTitle"/>
@@ -1021,7 +1023,7 @@ Host Name3</string>
                                     </textFieldCell>
                                 </textField>
                                 <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="33" translatesAutoresizingMaskIntoConstraints="NO" id="1699">
-                                    <rect key="frame" x="319" y="8" width="37" height="17"/>
+                                    <rect key="frame" x="327" y="8" width="37" height="17"/>
                                     <autoresizingMask key="autoresizingMask" flexibleMinX="YES"/>
                                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="5900" id="1700">
                                         <font key="font" metaFont="cellTitle"/>
@@ -1075,20 +1077,20 @@ DQ
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="336" y="421" width="423" height="143"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="949"/>
             <value key="minSize" type="size" width="213" height="107"/>
             <view key="contentView" id="1710">
-                <rect key="frame" x="0.0" y="0.0" width="423" height="143"/>
+                <rect key="frame" x="0.0" y="0.0" width="423" height="164"/>
                 <autoresizingMask key="autoresizingMask"/>
                 <subviews>
                     <box title="Reverse Connection" translatesAutoresizingMaskIntoConstraints="NO" id="1713">
-                        <rect key="frame" x="14" y="50" width="398" height="88"/>
+                        <rect key="frame" x="17" y="58" width="392" height="86"/>
                         <view key="contentView" id="lGB-UO-jpX">
-                            <rect key="frame" x="4" y="5" width="390" height="68"/>
+                            <rect key="frame" x="0.0" y="0.0" width="392" height="74"/>
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
                                 <textField toolTip="IP/Machine Name of listening VNC viewer" focusRingType="none" verticalHuggingPriority="749" translatesAutoresizingMaskIntoConstraints="NO" id="1714">
-                                    <rect key="frame" x="175" y="39" width="195" height="21"/>
+                                    <rect key="frame" x="175" y="42" width="197" height="24"/>
                                     <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="1715">
                                         <font key="font" metaFont="system"/>
                                         <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -1099,7 +1101,7 @@ DQ
                                     </connections>
                                 </textField>
                                 <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" preferredMaxLayoutWidth="166" translatesAutoresizingMaskIntoConstraints="NO" id="1716">
-                                    <rect key="frame" x="18" y="42" width="152" height="16"/>
+                                    <rect key="frame" x="18" y="46" width="152" height="16"/>
                                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Viewer Host Name or IP:" id="1717">
                                         <font key="font" metaFont="system"/>
                                         <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -1107,7 +1109,7 @@ DQ
                                     </textFieldCell>
                                 </textField>
                                 <textField toolTip="Port Number to connect listening VNC viewer" focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1718">
-                                    <rect key="frame" x="175" y="8" width="70" height="21"/>
+                                    <rect key="frame" x="175" y="8" width="70" height="24"/>
                                     <constraints>
                                         <constraint firstAttribute="width" constant="70" id="gad-og-gtQ"/>
                                     </constraints>
@@ -1121,7 +1123,7 @@ DQ
                                     </connections>
                                 </textField>
                                 <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" preferredMaxLayoutWidth="46" translatesAutoresizingMaskIntoConstraints="NO" id="2002">
-                                    <rect key="frame" x="136" y="11" width="34" height="16"/>
+                                    <rect key="frame" x="136" y="12" width="34" height="16"/>
                                     <string key="toolTip">Display Number for VNC Server
 Note: This number+5900 is the port that will be used</string>
                                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Port:" id="2003">
@@ -1148,7 +1150,7 @@ Note: This number+5900 is the port that will be used</string>
                         <font key="titleFont" metaFont="smallSystemBold"/>
                     </box>
                     <button toolTip="Add a listening VNC viewer." verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1711">
-                        <rect key="frame" x="324" y="13" width="86" height="32"/>
+                        <rect key="frame" x="328" y="20" width="75" height="24"/>
                         <buttonCell key="cell" type="push" title="Connect" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="1712">
                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                             <font key="font" metaFont="system"/>
@@ -1161,7 +1163,7 @@ DQ
                         </connections>
                     </button>
                     <button toolTip="Add a listening VNC viewer." verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1722">
-                        <rect key="frame" x="240" y="13" width="86" height="32"/>
+                        <rect key="frame" x="240" y="20" width="76" height="24"/>
                         <buttonCell key="cell" type="push" title="Cancel" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="1723">
                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                             <font key="font" metaFont="system"/>
@@ -1174,7 +1176,7 @@ Gw
                         </connections>
                     </button>
                     <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" preferredMaxLayoutWidth="193" translatesAutoresizingMaskIntoConstraints="NO" id="1724">
-                        <rect key="frame" x="14" y="16" width="159" height="30"/>
+                        <rect key="frame" x="14" y="16" width="159" height="34"/>
                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Reverse Connection Message" id="1725">
                             <font key="font" metaFont="smallSystem"/>
                             <color key="textColor" red="1" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
@@ -1189,6 +1191,7 @@ Gw
                     <constraint firstAttribute="bottom" secondItem="1722" secondAttribute="bottom" constant="20" symbolic="YES" id="Ge7-IM-fIN"/>
                     <constraint firstItem="1724" firstAttribute="leading" secondItem="1710" secondAttribute="leading" constant="16" id="OOH-TK-GJh"/>
                     <constraint firstItem="1711" firstAttribute="width" secondItem="1722" secondAttribute="width" id="RAB-m7-gvr"/>
+                    <constraint firstItem="1713" firstAttribute="top" secondItem="1710" secondAttribute="top" constant="20" symbolic="YES" id="RCD-JL-d6A"/>
                     <constraint firstItem="1713" firstAttribute="leading" secondItem="1710" secondAttribute="leading" constant="17" id="WfT-op-3Qb"/>
                     <constraint firstItem="1711" firstAttribute="baseline" secondItem="1722" secondAttribute="firstBaseline" id="ePy-sQ-1EF"/>
                     <constraint firstItem="1724" firstAttribute="top" secondItem="1713" secondAttribute="bottom" constant="8" symbolic="YES" id="hxe-5a-BHt"/>
@@ -1204,7 +1207,7 @@ Gw
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="610" y="634" width="430" height="390"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="949"/>
             <value key="minSize" type="size" width="213" height="107"/>
             <view key="contentView" id="1727">
                 <rect key="frame" x="0.0" y="0.0" width="430" height="390"/>
@@ -1226,11 +1229,11 @@ Clipboard sharing is unavailable prior to Mac OS X 10.5</string>
                         <rect key="frame" x="17" y="162" width="396" height="221"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                         <view key="contentView" id="Jsc-iY-VGb">
-                            <rect key="frame" x="4" y="5" width="388" height="199"/>
+                            <rect key="frame" x="0.0" y="0.0" width="396" height="207"/>
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
                                 <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="121" translatesAutoresizingMaskIntoConstraints="NO" id="1737">
-                                    <rect key="frame" x="3" y="138" width="125" height="19"/>
+                                    <rect key="frame" x="3" y="146" width="125" height="19"/>
                                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                     <string key="toolTip">Display Number for VNC Server
 Note: This number+5900 is the port that will be used</string>
@@ -1241,7 +1244,7 @@ Note: This number+5900 is the port that will be used</string>
                                     </textFieldCell>
                                 </textField>
                                 <popUpButton verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1739">
-                                    <rect key="frame" x="130" y="134" width="90" height="26"/>
+                                    <rect key="frame" x="130" y="142" width="98" height="26"/>
                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                     <string key="toolTip">Display Number for VNC Server
 Note: This number+5900 is the port that will be used</string>
@@ -1270,7 +1273,7 @@ Note: This number+5900 is the port that will be used</string>
                                     </connections>
                                 </popUpButton>
                                 <textField focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1754">
-                                    <rect key="frame" x="310" y="137" width="64" height="22"/>
+                                    <rect key="frame" x="318" y="145" width="64" height="22"/>
                                     <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
                                     <string key="toolTip">Port Number that VNC will use to  communicate.
 Note: Same as Display Number+5900
@@ -1285,7 +1288,7 @@ Note: Same as Display Number+5900</string>
                                     </connections>
                                 </textField>
                                 <textField toolTip="Name that the VNC viewer will see for this server." focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="100" translatesAutoresizingMaskIntoConstraints="NO" id="1758">
-                                    <rect key="frame" x="24" y="166" width="104" height="20"/>
+                                    <rect key="frame" x="24" y="174" width="104" height="20"/>
                                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Display Name:" id="1759">
                                         <font key="font" metaFont="system"/>
@@ -1294,7 +1297,7 @@ Note: Same as Display Number+5900</string>
                                     </textFieldCell>
                                 </textField>
                                 <textField toolTip="Name that the VNC viewer will see for this server." focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1760">
-                                    <rect key="frame" x="133" y="167" width="241" height="22"/>
+                                    <rect key="frame" x="133" y="175" width="249" height="22"/>
                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                     <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" title="Mac OS X" drawsBackground="YES" id="1761">
                                         <font key="font" metaFont="system"/>
@@ -1309,11 +1312,11 @@ Note: Same as Display Number+5900</string>
                                     <rect key="frame" x="13" y="7" width="366" height="121"/>
                                     <autoresizingMask key="autoresizingMask"/>
                                     <view key="contentView" id="0lc-Hl-MQJ">
-                                        <rect key="frame" x="4" y="5" width="358" height="101"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="366" height="109"/>
                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                         <subviews>
                                             <textField focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1763">
-                                                <rect key="frame" x="167" y="69" width="84" height="22"/>
+                                                <rect key="frame" x="167" y="77" width="92" height="22"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                                 <string key="toolTip">Password required to connect with VNC Client.
 Note: Size is not preserved</string>
@@ -1354,7 +1357,7 @@ Note: Size is not preserved</string>
                                                 </connections>
                                             </matrix>
                                             <button fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1769">
-                                                <rect key="frame" x="27" y="6" width="379" height="18"/>
+                                                <rect key="frame" x="27" y="14" width="379" height="18"/>
                                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                 <buttonCell key="cell" type="check" title="Require Remote Login (SSH)" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="1770">
                                                     <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
@@ -1368,7 +1371,7 @@ Note: Size is not preserved</string>
                                     </view>
                                 </box>
                                 <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="46" translatesAutoresizingMaskIntoConstraints="NO" id="2000">
-                                    <rect key="frame" x="259" y="138" width="50" height="19"/>
+                                    <rect key="frame" x="259" y="146" width="50" height="19"/>
                                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                     <string key="toolTip">Display Number for VNC Server
 Note: This number+5900 is the port that will be used</string>
@@ -1421,14 +1424,14 @@ Note: This number+5900 is the port that will be used</string>
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES" resizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="207" y="859" width="382" height="164"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="949"/>
             <value key="minSize" type="size" width="213" height="107"/>
-            <view key="contentView" id="1772">
-                <rect key="frame" x="0.0" y="0.0" width="382" height="155"/>
+            <view key="contentView" misplaced="YES" id="1772">
+                <rect key="frame" x="0.0" y="0.0" width="382" height="164"/>
                 <autoresizingMask key="autoresizingMask"/>
                 <subviews>
                     <textField focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1773">
-                        <rect key="frame" x="218" y="81" width="88" height="21"/>
+                        <rect key="frame" x="218" y="85" width="88" height="24"/>
                         <string key="toolTip">Password required to connect with VNC Client.
 Note: Password length is not preserved</string>
                         <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="1774">
@@ -1442,7 +1445,7 @@ Note: Password length is not preserved</string>
                         </connections>
                     </textField>
                     <matrix verticalHuggingPriority="750" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1775">
-                        <rect key="frame" x="84" y="61" width="134" height="38"/>
+                        <rect key="frame" x="84" y="68" width="134" height="38"/>
                         <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                         <size key="cellSize" width="134" height="18"/>
                         <size key="intercellSpacing" width="4" height="2"/>
@@ -1467,7 +1470,7 @@ Note: Password length is not preserved</string>
                         </connections>
                     </matrix>
                     <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" preferredMaxLayoutWidth="353" translatesAutoresizingMaskIntoConstraints="NO" id="1779">
-                        <rect key="frame" x="17" y="110" width="348" height="32"/>
+                        <rect key="frame" x="17" y="117" width="348" height="32"/>
                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Before accepting connections from VNC clients you must select an authentication type:" id="1780">
                             <font key="font" metaFont="system"/>
                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -1475,7 +1478,7 @@ Note: Password length is not preserved</string>
                         </textFieldCell>
                     </textField>
                     <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1781">
-                        <rect key="frame" x="302" y="12" width="66" height="32"/>
+                        <rect key="frame" x="305" y="19" width="56" height="24"/>
                         <buttonCell key="cell" type="push" title="Done" bezelStyle="rounded" alignment="center" enabled="NO" borderStyle="border" inset="2" id="1782">
                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                             <font key="font" metaFont="system"/>

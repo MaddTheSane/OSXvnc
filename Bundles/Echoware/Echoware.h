@@ -5,7 +5,7 @@
 #pragma once
 #endif
 
-extern "C" char* GetDllVersion();
+extern "C" const char* GetDllVersion();
 extern "C" bool InitializeProxyDll();
 extern "C" void SetLoggingOptions(bool bEnablelogging, char *szLogPath);
 extern "C" void EnableLogging(bool bEnablelogging);

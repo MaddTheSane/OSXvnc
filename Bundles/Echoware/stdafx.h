@@ -9,6 +9,6 @@
 
 //#include <windows.h>
 
-#include "globals.h"
+#include "Globals.h"
 
 #endif

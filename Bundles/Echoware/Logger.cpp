@@ -1,4 +1,4 @@
-#include "StdAfx.h"
+#include "stdafx.h"
 #include <time.h>
 #include "Logger.h"
 
@@ -105,7 +105,7 @@ void CLogger::WriteFormated(const char* szFormat, ...)
 	va_start(valist, szFormat);
 
 	char szMsg[1024];
-	vsprintf(szMsg, szFormat, valist);
+	vsnprintf(szMsg, sizeof(szMsg), szFormat, valist);
 
 	va_end(valist);
 

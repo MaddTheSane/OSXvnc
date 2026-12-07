@@ -1,5 +1,5 @@
 #include "StdAfx.h"
-#include "proxiesmanager.h"
+#include "ProxiesManager.h"
 #include "DllProxyInfo.h"
 //#include <algorithm>
 

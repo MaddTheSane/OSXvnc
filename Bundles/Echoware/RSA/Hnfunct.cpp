@@ -3,15 +3,15 @@ Functions for work with huge numbers
 IgorSharov@rambler.ru
 */
 
-#include "stdafx.h"
+#include "StdAfx.h"
 //#include <conio.h>	//Debug
 #include <time.h>		//Debug
-#include "Hnumber.h"
-#include "operator.h"
-#include "commonf.h"
+#include "HNumber.h"
+#include "Operator.h"
+#include "Commonf.h"
 #include <string.h>
 #include <stdio.h>
-#include "MyPrint.h"
+#include "Myprint.h"
 
 #define buf_s 2222
 extern time_t ModPower_Time;

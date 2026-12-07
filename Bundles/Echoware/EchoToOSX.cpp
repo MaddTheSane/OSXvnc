@@ -45,11 +45,12 @@ void *CreateThread(int securityFlags,
 bool PostThreadMessage(unsigned long , int, void *, int)
 {
 	// mach_msg, socket comm, shared state?
+	return false;
 }
 
 bool PeekMessage(void *, int,int,int, int)
 {
-
+	return false;
 }
 
 bool ShutdownThread(void *shutdownThread, unsigned long waitTimeout, bool *shouldQuit, bool *hasQuit)

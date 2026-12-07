@@ -1,16 +1,16 @@
 /*
 IgorSharov@rambler.ru
 */
-#include "stdafx.h"
+#include "StdAfx.h"
 //#include <conio.h>
 #include <string.h>
 #include <math.h>
 #include <stdlib.h>
 
-#include "operator.h"
-#include "CommonF.h"
+#include "Operator.h"
+#include "Commonf.h"
 #include "HNumber.h"
-#include "HNfunct.h"
+#include "Hnfunct.h"
 #include "MyTypes.h"
 
 static void Add1(HugeNumber &a, word m);
@@ -38,7 +38,7 @@ HugeNumber::HugeNumber(unsigned long num)
 	word i;
 	HugeNumber a;
 
-	sprintf(x, "%lu", num);	//ultoa(num,x,10);
+	snprintf(x, sizeof(x), "%lu", num);	//ultoa(num,x,10);
 	Convert(x,a);
 
 	for (i=0; i<MaxRazr; i++) digit[i]=a.digit[i];
@@ -353,7 +353,7 @@ char* HugeNumber::ToHexStr(char *pointer, int size)
 	if (size < this->Razr()*razr+1) return NULL; // Malo pamiati.
 
 	strcpy(buf,"%");
-	sprintf(format,"%s%02iX",buf,razr);
+	snprintf(format, sizeof(format), "%s%02iX",buf,razr);
 	pointer[0]=0;
 	for (i=this->Razr()-1; i>=0; i--)
 	{

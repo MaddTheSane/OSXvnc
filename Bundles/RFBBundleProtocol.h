@@ -11,9 +11,9 @@
 // These work on the class but they aren't defined anywhere
 @interface NSObject (ClassPerform)
 
-+ performSelector:(SEL) aSelector;
-
-+ performSelector:(SEL) aSelector withObject: (id) anObject;
+//+ performSelector:(SEL) aSelector;
+//
+//+ performSelector:(SEL) aSelector withObject: (id) anObject;
 
 @end
 

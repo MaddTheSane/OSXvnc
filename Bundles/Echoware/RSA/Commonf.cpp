@@ -1,5 +1,5 @@
 // General purpose functions
-#include "stdafx.h"
+#include "StdAfx.h"
 //#include <conio.h>
 #include <math.h>
 #include <string.h>

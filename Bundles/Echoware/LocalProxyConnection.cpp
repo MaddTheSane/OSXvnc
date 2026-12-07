@@ -1,4 +1,4 @@
-#include "StdAfx.h"
+#include "stdafx.h"
 #include "LocalProxyConnection.h"
 
 CLocalProxyConnection::CLocalProxyConnection(void)
