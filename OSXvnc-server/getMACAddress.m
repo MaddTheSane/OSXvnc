@@ -79,8 +79,8 @@
 static kern_return_t FindEthernetInterfaces(io_iterator_t *matchingServices);
 static kern_return_t GetMACAddress(io_iterator_t intfIterator, UInt8 *MACAddress, UInt8 bufferSize);
 
-// Returns an iterator containing the primary (built-in) Ethernet interface. The caller is responsible for
-// releasing the iterator after the caller is done with it.
+/// Returns an iterator containing the primary (built-in) Ethernet interface. The caller is responsible for
+/// releasing the iterator after the caller is done with it.
 static kern_return_t FindEthernetInterfaces(io_iterator_t *matchingServices)
 {
     kern_return_t    kernResult;
@@ -143,7 +143,7 @@ static kern_return_t FindEthernetInterfaces(io_iterator_t *matchingServices)
     // IOServiceGetMatchingServices retains the returned iterator, so release the iterator when we're done with it.
     // IOServiceGetMatchingServices also consumes a reference on the matching dictionary so we don't need to release
     // the dictionary explicitly.
-    kernResult = IOServiceGetMatchingServices(kIOMasterPortDefault, matchingDict, matchingServices);
+    kernResult = IOServiceGetMatchingServices(kIOMainPortDefault, matchingDict, matchingServices);
     if (KERN_SUCCESS != kernResult) {
         printf("IOServiceGetMatchingServices returned 0x%08x\n", kernResult);
     }
@@ -151,9 +151,9 @@ static kern_return_t FindEthernetInterfaces(io_iterator_t *matchingServices)
     return kernResult;
 }
 
-// Given an iterator across a set of Ethernet interfaces, return the MAC address of the last one.
-// If no interfaces are found the MAC address is set to an empty string.
-// In this sample the iterator should contain just the primary interface.
+//! Given an iterator across a set of Ethernet interfaces, return the MAC address of the last one.
+//! If no interfaces are found the MAC address is set to an empty string.
+//! In this sample the iterator should contain just the primary interface.
 static kern_return_t GetMACAddress(io_iterator_t intfIterator, UInt8 *MACAddress, UInt8 bufferSize)
 {
     io_object_t    intfService;

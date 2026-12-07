@@ -110,9 +110,9 @@ void rfbSecurityResultMessage(rfbClientPtr cl, int result, char *errorString) {
 }
 
 /**
- * rfbAuthNewClient is called when we reach the point of authenticating
+ * `rfbAuthNewClient` is called when we reach the point of authenticating
  * a new client.  If authentication isn't being used then we simply send
- * rfbNoAuth.  Otherwise we send rfbVncAuth plus the challenge.
+ * `rfbNoAuth`.  Otherwise we send `rfbVncAuth` plus the challenge.
  */
 void rfbAuthNewClient(rfbClientPtr cl) {
     char buf[4 + CHALLENGESIZE+256];// 256 for error messages
@@ -292,7 +292,7 @@ void rfbProcessAuthVersion(rfbClientPtr cl) {
 }
 
 /*!
- * rfbAuthProcessClientMessage is called when the client sends its
+ * `rfbAuthProcessClientMessage` is called when the client sends its
  * authentication response.
  */
 void rfbAuthProcessClientMessage(rfbClientPtr cl) {

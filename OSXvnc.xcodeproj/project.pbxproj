@@ -27,7 +27,7 @@
 		5592F54D2CAD3890008F7B09 /* TigerExtensions.m in Sources */ = {isa = PBXBuildFile; fileRef = 5592F5482CAD37E4008F7B09 /* TigerExtensions.m */; };
 		5592F54E2CAD3AF6008F7B09 /* VNCBundle.m in Sources */ = {isa = PBXBuildFile; fileRef = 5592F54B2CAD37E4008F7B09 /* VNCBundle.m */; };
 		5592F54F2CAD3B05008F7B09 /* VNCBundle.m in Sources */ = {isa = PBXBuildFile; fileRef = 5592F54B2CAD37E4008F7B09 /* VNCBundle.m */; };
-		9199995B0B1135FF0099EA7A /* getMACAddress.c in Sources */ = {isa = PBXBuildFile; fileRef = 919999430B11348E0099EA7A /* getMACAddress.c */; };
+		9199995B0B1135FF0099EA7A /* getMACAddress.m in Sources */ = {isa = PBXBuildFile; fileRef = 919999430B11348E0099EA7A /* getMACAddress.m */; };
 		AB25D81F08686B520065843D /* Credits.rtf in Resources */ = {isa = PBXBuildFile; fileRef = F57BB467027E036F014B5D3F /* Credits.rtf */; };
 		AB25D82008686B520065843D /* Vine Server Release Notes.rtf in Resources */ = {isa = PBXBuildFile; fileRef = AB541C2907A0264F00B63668 /* Vine Server Release Notes.rtf */; };
 		AB25D82108686B520065843D /* Copying.rtf in Resources */ = {isa = PBXBuildFile; fileRef = AB541C3B07A0273500B63668 /* Copying.rtf */; };
@@ -37,9 +37,9 @@
 		AB25D82E08686B520065843D /* NSAuthorization.m in Sources */ = {isa = PBXBuildFile; fileRef = ABD8EC08058A0BD600C84739 /* NSAuthorization.m */; };
 		AB25D83008686B520065843D /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */; };
 		AB25D83108686B520065843D /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABEE28F804C8745B00A80117 /* Security.framework */; };
-		AB25D895086870420065843D /* auth.c in Sources */ = {isa = PBXBuildFile; fileRef = F538E01002F9812901A80186 /* auth.c */; };
+		AB25D895086870420065843D /* auth.m in Sources */ = {isa = PBXBuildFile; fileRef = F538E01002F9812901A80186 /* auth.m */; };
 		AB25D896086870430065843D /* corre.c in Sources */ = {isa = PBXBuildFile; fileRef = F538E01302F9812901A80186 /* corre.c */; };
-		AB25D897086870430065843D /* cutpaste.c in Sources */ = {isa = PBXBuildFile; fileRef = F538E01402F9812901A80186 /* cutpaste.c */; };
+		AB25D897086870430065843D /* cutpaste.m in Sources */ = {isa = PBXBuildFile; fileRef = F538E01402F9812901A80186 /* cutpaste.m */; };
 		AB25D898086870440065843D /* dimming.c in Sources */ = {isa = PBXBuildFile; fileRef = F538E01502F9812901A80186 /* dimming.c */; };
 		AB25D899086870460065843D /* VNCServer.m in Sources */ = {isa = PBXBuildFile; fileRef = F58DDDE8056A861001A8015E /* VNCServer.m */; };
 		AB25D89A086870490065843D /* mousecursor.c in Sources */ = {isa = PBXBuildFile; fileRef = F5C9A8F1038C6F5D01A80117 /* mousecursor.c */; };
@@ -171,7 +171,7 @@
 		5592F54A2CAD37E4008F7B09 /* VNCBundle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = VNCBundle.h; sourceTree = "<group>"; };
 		5592F54B2CAD37E4008F7B09 /* VNCBundle.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = VNCBundle.m; sourceTree = "<group>"; };
 		919999420B11348C0099EA7A /* getMACAddress.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = getMACAddress.h; sourceTree = "<group>"; };
-		919999430B11348E0099EA7A /* getMACAddress.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; path = getMACAddress.c; sourceTree = "<group>"; };
+		919999430B11348E0099EA7A /* getMACAddress.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = getMACAddress.m; sourceTree = "<group>"; };
 		AB25D83708686B520065843D /* VineServer-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "VineServer-Info.plist"; sourceTree = "<group>"; };
 		AB25D83808686B520065843D /* Vine Server.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Vine Server.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		AB25DA3A0868842E0065843D /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
@@ -198,9 +198,9 @@
 		ABEE28F804C8745B00A80117 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
 		ABF191B704E447A400A80117 /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
 		ABFC222B0AF08CBA00BCE727 /* VineServer.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = VineServer.icns; sourceTree = "<group>"; };
-		F538E01002F9812901A80186 /* auth.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; path = auth.c; sourceTree = "<group>"; };
+		F538E01002F9812901A80186 /* auth.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = auth.m; sourceTree = "<group>"; };
 		F538E01302F9812901A80186 /* corre.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = corre.c; sourceTree = "<group>"; };
-		F538E01402F9812901A80186 /* cutpaste.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; path = cutpaste.c; sourceTree = "<group>"; usesTabs = 1; };
+		F538E01402F9812901A80186 /* cutpaste.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = cutpaste.m; sourceTree = "<group>"; usesTabs = 1; };
 		F538E01502F9812901A80186 /* dimming.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = dimming.c; sourceTree = "<group>"; };
 		F538E01602F9812901A80186 /* hextile.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; path = hextile.c; sourceTree = "<group>"; };
 		F538E01902F9812901A80186 /* keysym.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = keysym.h; sourceTree = "<group>"; };
@@ -375,6 +375,7 @@
 				F570ED1002F9DA7601A80186 /* OSXvnc.icns */,
 				F54B48D8038C32FA01A80117 /* OSXvnc.tiff */,
 				AB83C53A12724F8B0096F6A7 /* Version.txt */,
+				ABDBE34515BA2A9D00558229 /* MainMenu.xib */,
 			);
 			name = Resources;
 			sourceTree = "<group>";
@@ -439,7 +440,6 @@
 			children = (
 				29B97315FDCFA39411CA2CEA /* Other Sources */,
 				29B97317FDCFA39411CA2CEA /* Resources */,
-				ABDBE34515BA2A9D00558229 /* MainMenu.xib */,
 				ABD8EC07058A0BD600C84739 /* NSAuthorization.h */,
 				ABD8EC08058A0BD600C84739 /* NSAuthorization.m */,
 				F5456A2902FAD08901A80117 /* VNCController.h */,
@@ -462,11 +462,11 @@
 				F5C9A8F6038C74D301A80117 /* CGS.h */,
 				F538E11302F9812C01A80186 /* rfb.h */,
 				F538E11402F9812C01A80186 /* rfbproto.h */,
-				F538E01002F9812901A80186 /* auth.c */,
+				F538E01002F9812901A80186 /* auth.m */,
 				F538E01302F9812901A80186 /* corre.c */,
 				919999420B11348C0099EA7A /* getMACAddress.h */,
-				919999430B11348E0099EA7A /* getMACAddress.c */,
-				F538E01402F9812901A80186 /* cutpaste.c */,
+				919999430B11348E0099EA7A /* getMACAddress.m */,
+				F538E01402F9812901A80186 /* cutpaste.m */,
 				F538E01502F9812901A80186 /* dimming.c */,
 				F5C9A8F1038C6F5D01A80117 /* mousecursor.c */,
 				F538E01602F9812901A80186 /* hextile.c */,
@@ -864,9 +864,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AB25D895086870420065843D /* auth.c in Sources */,
+				AB25D895086870420065843D /* auth.m in Sources */,
 				AB25D896086870430065843D /* corre.c in Sources */,
-				AB25D897086870430065843D /* cutpaste.c in Sources */,
+				AB25D897086870430065843D /* cutpaste.m in Sources */,
 				AB25D898086870440065843D /* dimming.c in Sources */,
 				AB25D899086870460065843D /* VNCServer.m in Sources */,
 				AB25D89A086870490065843D /* mousecursor.c in Sources */,
@@ -886,7 +886,7 @@
 				AB25D8AA086870560065843D /* zrle.cc in Sources */,
 				ABA7B3D60948CB5D00CD7499 /* d3des.c in Sources */,
 				ABA7B3D70948CB5D00CD7499 /* vncauth.c in Sources */,
-				9199995B0B1135FF0099EA7A /* getMACAddress.c in Sources */,
+				9199995B0B1135FF0099EA7A /* getMACAddress.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1456,6 +1456,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "de.uni-mannheim.VineServer";
 				PRODUCT_NAME = "Vine Server";
 				PROVISIONING_PROFILE = "";
+				STRINGS_FILE_OUTPUT_ENCODING = binary;
 				WRAPPER_EXTENSION = app;
 			};
 			name = Development;
@@ -1479,6 +1480,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "de.uni-mannheim.VineServer";
 				PRODUCT_NAME = "Vine Server";
 				PROVISIONING_PROFILE = "";
+				STRINGS_FILE_OUTPUT_ENCODING = binary;
 				WRAPPER_EXTENSION = app;
 			};
 			name = Deployment;
